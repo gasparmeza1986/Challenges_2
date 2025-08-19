@@ -75,7 +75,7 @@ Tasa de churn por contrato, método de pago y servicio de internet.
 
 Clonar este repositorio:
 
-git clone https://github.com/tu_usuario/nombre_repositorio.git
+git clone (https://github.com/gasparmeza1986/Challenges_2/)
 
 
 Abrir el notebook en Google Colab o Jupyter.
